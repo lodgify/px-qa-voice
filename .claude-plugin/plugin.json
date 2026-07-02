@@ -1,0 +1,17 @@
+{
+  "name": "px-qa-voice",
+  "version": "1.0.0",
+  "description": "Write QA work documents in your own voice and keep AI tells out of them. Trains an individual voice profile from your real bug reports, test plans, sign-offs, Slack recaps, and Jira tickets, layered on a Lodgify PX QA team baseline, and refines over time. Runs alongside any QA doc generation in Cowork to apply voice and scan for AI patterns. Stores profiles locally under training/voice/.",
+  "author": {
+    "name": "Lodgify PX QA"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "qa",
+    "voice-training",
+    "ai-detection",
+    "lodgify",
+    "px-qa",
+    "writing"
+  ]
+}

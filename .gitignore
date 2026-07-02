@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Local QA voice training data (per-user, never committed)
+training/voice/samples/
+training/voice/analysis/
+training/voice/profile.md
+.coworker/
